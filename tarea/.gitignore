@@ -1,0 +1,21 @@
+# Carpetas de compilación
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+.vs/
+
+# Archivos de usuario de Visual Studio
+*.user
+*.suo
+*.vcxproj.user
+
+# Ejecutables y librerías compiladas
+*.exe
+*.obj
+*.pdb
+*.ilk
+# Paquetes de NuGet
+packages/
